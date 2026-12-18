@@ -135,7 +135,7 @@ local function isWeaponHolsterable(weap)
     return false
 end
 
-RegisterNetEvent('qb-weapons:ResetHolster', function()
+RegisterNetEvent('ascend-weapons:ResetHolster', function()
     holstered = true
     canFire = true
     currWeap = `WEAPON_UNARMED`
@@ -145,7 +145,7 @@ RegisterNetEvent('qb-weapons:ResetHolster', function()
 end)
 
 RegisterNetEvent('qb-weapons:client:DrawWeapon', function()
-    if GetResourceState('qb-inventory') == 'missing' then return end
+    if GetResourceState('ascend-inventory') == 'missing' then return end
     local sleep
     local weaponCheck = 0
     while true do
@@ -328,7 +328,7 @@ end)
 
 function CeaseFire()
     CreateThread(function()
-        if GetResourceState('qb-inventory') == 'missing' then return end
+        if GetResourceState('ascend-inventory') == 'missing' then return end
         while not canFire do
             DisableControlAction(0, 25, true)
             DisablePlayerFiring(PlayerId(), true)
