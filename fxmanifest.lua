@@ -6,6 +6,7 @@ description 'Manages all weapon logic for ammo, attachments, and more'
 version '1.0.0'
 
 shared_scripts {
+    '@ascend-base/bridge/qb/names.lua', -- keep first
     '@ascend-base/shared/locale.lua',
     'locales/en.lua',
     'locales/*.lua',
@@ -25,3 +26,5 @@ files {
 }
 
 data_file 'WEAPONINFO_FILE_PATCH' 'weaponsnspistol.meta'
+
+provide 'qb-weapons'

@@ -144,7 +144,7 @@ RegisterNetEvent('ascend-weapons:ResetHolster', function()
     wearingHolster = nil
 end)
 
-RegisterNetEvent('qb-weapons:client:DrawWeapon', function()
+RegisterNetEvent('ascend-weapons:client:DrawWeapon', function()
     if GetResourceState('ascend-inventory') == 'missing' then return end
     local sleep
     local weaponCheck = 0
